@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact KOLAPEX WEB STUDIO for professional website development.">
+  <title>Contact Us | KOLAPEX WEB STUDIO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">KOLAPEX<span>.</span></a>
+    <a href="#contact" class="nav-link">Let's Talk ↗</a>
+  </header>
+
+  <main class="container" id="contact">
+
+    <section class="intro">
+      <span class="tag">CONTACT OUR STUDIO</span>
+      <h1>Let's build something <span>amazing.</span></h1>
+      <p>
+        Have a project in mind? Tell us about it.
+        We'd love to hear from you and help bring your ideas to life.
+      </p>
+
+      <div class="contact-info">
+        <div class="info-item">
+          <span class="info-icon">✉</span>
+          <div>
+            <small>EMAIL US</small>
+            <p>Let's discuss your project</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">⌖</span>
+          <div>
+            <small>OUR STUDIO</small>
+            <p>Creative digital solutions worldwide</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">↗</span>
+          <div>
+            <small>WORK WITH US</small>
+            <p>Available for new projects</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-card">
+      <div class="form-heading">
+        <h2>Send us a message</h2>
+        <p>Fill in the details below and let's get started.</p>
+      </div>
+
+      <form id="contactForm">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name"
+              placeholder="Your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email"
+              placeholder="you@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+              placeholder="+234 000 000 0000">
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company Name</label>
+            <input type="text" id="company" name="company"
+              placeholder="Your business name">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="service">Service Required *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Website Design</option>
+              <option>Website Development</option>
+              <option>E-commerce Website</option>
+              <option>Web Application</option>
+              <option>Website Redesign</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="budget">Project Budget</label>
+            <select id="budget" name="budget">
+              <option value="">Select your budget</option>
+              <option>Below ₦100,000</option>
+              <option>₦100,000 - ₦300,000</option>
+              <option>₦300,000 - ₦500,000</option>
+              <option>₦500,000 - ₦1,000,000</option>
+              <option>Above ₦1,000,000</option>
+              <option>Let's discuss</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Tell us about your project *</label>
+          <textarea id="message" name="message" rows="5"
+            placeholder="Describe your project and what you want to achieve..."
+            required></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn">
+          Send Message <span>↗</span>
+        </button>
+
+        <p id="formStatus" role="status" aria-live="polite"></p>
+
+        <p class="privacy">
+          By submitting this form, you agree to be contacted about your project.
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 KOLAPEX WEB STUDIO. All rights reserved.</p>
+    <p>Designed with purpose. Built with excellence.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+  
